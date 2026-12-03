@@ -1,5 +1,5 @@
 // Garde l'appli dans le téléphone pour qu'elle s'ouvre sans réseau.
-const V = 'cola-v1';
+const V = 'cola-v2';
 const FICHIERS = ['./', 'index.html', 'config.js', 'manifest.webmanifest', 'icone.svg', 'icone-192.png', 'icone-512.png'];
 self.addEventListener('install', e => {
   e.waitUntil(caches.open(V).then(c => c.addAll(FICHIERS)).then(() => self.skipWaiting()));
